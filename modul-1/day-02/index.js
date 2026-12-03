@@ -224,3 +224,46 @@ while (count < thresholdCount) {
     console.log("Still Counting with While")
 }
 
+console.log("------------------")
+
+// -- Nested For
+// ada perulangan di dalam perulangan
+
+// case: memberikan daftar nomor meja dan pilihan paket menu
+// array -> untuk menampung daftar meja dan paket makanan
+
+const tableNumbers = ["Meja 1", "Meja 2"]
+const foodPackages = ["Paket Ayam", "Paket Ikan"]
+let orderSummary = ""
+
+for (let tableIdx = 0; tableIdx < tableNumbers.length; tableIdx++){
+    for(let packageIdx = 0; packageIdx < foodPackages.length; packageIdx++){
+        orderSummary = orderSummary +  `${tableNumbers[tableIdx]} -> ${foodPackages[packageIdx]} \n`
+    }
+}
+
+console.log(orderSummary)
+
+console.log("------------------")
+
+// -- Nested While
+
+// case: pelayanan antrean per loker teller
+
+const totalTellers = 2
+const customerPerTeller = 3
+let currentTeller = 1
+let serviceLog = ""
+
+while (currentTeller <= totalTellers){
+    let currentCustomer = 1
+
+    while (currentCustomer <= customerPerTeller){
+        serviceLog = serviceLog + `Teller ${currentTeller} melayani Antrean ${currentCustomer} \n`
+        currentCustomer++
+    }
+
+    currentTeller++
+}
+
+console.log(serviceLog)
