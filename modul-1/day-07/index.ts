@@ -185,6 +185,7 @@ const memberMap: Map<string, MemberInfo> = new Map<string, MemberInfo>();
 memberMap.set("M-001", { name: "Budi", tier: "Gold" });
 memberMap.set("M-002", { name: "Tono", tier: "Silver" });
 memberMap.set("M-003", { name: "Sari", tier: "Bronze" });
+memberMap.set("M-004", { name: "Budi", tier: "Platinum" });
 
 // untuk ngecek apakah M-002 itu ada isinya atau enggak
 console.log(memberMap.has("M-002"));
