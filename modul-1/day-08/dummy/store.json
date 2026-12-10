@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "Indomie Goreng",
+      "price": 4500,
+      "stock": 10
+    },
+    {
+      "id": 2,
+      "title": "Minyak Bimoli",
+      "price": 50000,
+      "stock": 15
+    },
+    {
+      "id": 3,
+      "title": "",
+      "price": 50000,
+      "stock": 15
+    }
+  ]
+}
