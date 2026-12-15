@@ -1,0 +1,133 @@
+/* External style: file terpisah agar rapih dan bisa dipakai banyak tempat */
+
+body {
+  font-family: "Montserrat";
+}
+
+.external-box {
+  background-color: #dcfce7;
+  color: #15803d;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.demo-selector-tag {
+  background-color: aquamarine;
+}
+
+.demo-selector-tag h2 {
+  color: red;
+}
+
+.demo-selector-tag p {
+  color: green;
+}
+
+/* Demo CSS untuk styling dasar */
+.demo-section {
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+.color-hex {
+  color: #dc2626;
+}
+
+.color-rgb {
+  color: rgb(37, 99, 235);
+}
+
+.color-rgba {
+  color: rgba(22, 163, 74, 0.7);
+}
+
+.bg-solid {
+  background-color: #fef3c7;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.bg-soft {
+  background-color: rgb(224, 245, 254);
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.bg-transparent {
+  background-color: rgba(147, 51, 234, 0.1);
+  padding: 8px;
+}
+
+.bg-img-cover {
+  background-image: url("../assets/capy-figure.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  background-color: #334155;
+  height: 80px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.bg-img-repeat {
+  background-image: url("../assets/capy-figure.jpg");
+  background-size: 60px 40px;
+  background-repeat: repeat;
+  background-position: center;
+  color: #ffffff;
+  background-color: #334155;
+  height: 80px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.size-px {
+  width: 820px;
+  height: 40px;
+  background-color: orange;
+  color: black;
+  padding: 5px;
+}
+
+.size-percent {
+  width: 50%;
+  height: 40px;
+  background-color: orange;
+  color: black;
+  padding: 5px;
+}
+
+.margin-all {
+  background-color: #fed7aa;
+  margin: 20px;
+  padding: 8px;
+}
+
+.margin-two {
+  background-color: #f3a347;
+  margin: 10px 60px;
+  padding: 8px;
+}
+
+.padding-small {
+  background-color: #e0e7ff;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.padding-large {
+  background-color: #7595fc;
+  padding: 24px;
+  margin-bottom: 8px;
+}
+
+.button-submit {
+  padding: 10px;
+  background-color: #28ed70;
+  color: white;
+}
+
+.button-submit:hover {
+  background-color: #15803d;
+}

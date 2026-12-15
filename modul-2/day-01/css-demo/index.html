@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ngambil font dari google lewat CDN (Content Delivery Network)-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External style : menghubungkan file style.css dari luar -->
+    <link rel="stylesheet" href="./style.css" />
+    <title>Demo Cara Penulisan CSS</title>
+    <!-- Internal style : ditulis di dalam tag <style> -->
+    <style>
+      .internal-box {
+        background-color: #e0f2fe;
+        color: #0369a1;
+        padding: 12px;
+        margin-bottom: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Demo 3 Cara Penulisan CSS</h2>
+
+    <!-- Inline style : ditulis langsung di atribut style -->
+    <div style="color: blue">
+      <strong>1. Inline style:</strong> Aturan CSS menempel langsung di tag HTML
+      ini
+    </div>
+
+    <!-- target untuk internal style -->
+    <div class="internal-box">
+      <strong>2. Internal style:</strong> Aturan CSS diambil dari tag
+      &lt;style&gt; di bagian &lt;head&gt;
+    </div>
+
+    <!-- target untuk external style -->
+    <div class="external-box">
+      <strong>3. External style:</strong> Aturan CSS diambil dari file style.css
+    </div>
+
+    <section class="demo-selector-tag">
+      <h2>Demo Selector h3 dan p</h2>
+      <p>Ini adalah contoh penerapan selector tag</p>
+    </section>
+
+    <section>
+      <h2>Demo Dasar Styling CSS</h2>
+
+      <!-- Color (hex,rgb,rgba) -->
+      <div class="demo-section">
+        <h3>1. Color (Warna Teks)</h3>
+        <p class="color-hex">Contoh 1: warna teks menggunakan Hex #dc2626</p>
+        <p class="color-rgb">
+          Contoh 2: warna teks menggunakan RGB rgb(37, 99, 235)
+        </p>
+        <p class="color-rgba">
+          Contoh 3: warna teks menggunakan RGBA rgba(22, 163, 74, 0.7)
+        </p>
+      </div>
+
+      <!-- Background color -->
+      <div class="demo-section">
+        <h3>2. Background Color</h3>
+        <div class="bg-solid">Contoh 1: Background warna solid</div>
+        <div class="bg-soft">Contoh 2: Background warna lembut</div>
+        <div class="bg-transparent">Contoh 3: Background transparan</div>
+      </div>
+
+      <!-- Background image -->
+      <section class="demo-section">
+        <h3>3. Background Image</h3>
+        <div class="bg-img-cover">
+          Contoh 1: Background image ukuran penuh (cover)
+        </div>
+        <div class="bg-img-repeat">
+          Contoh 2: Background image berulang (repeat)
+        </div>
+      </section>
+
+      <!-- Width & Height  -->
+      <section class="demo-section">
+        <h3>4. Width Height</h3>
+        <div class="size-px">Ukuran tetap dengan pixel</div>
+        <div class="size-percent">lebar responsif menyesuaikan layar</div>
+      </section>
+
+      <!-- Margin -->
+      <section class="demo-section">
+        <h3>5. Margin (Jarak Luar Antar-Elemen)/h3>
+       <div class="margin-all">Contoh 1: Margin sama semua di semua sisi (margin:20px)</div>
+       <div class="margin-two">Contoh 2: Margin atas-bawah (10px) dan kanan-kiri(40px)</div>
+      </section>
+
+          <!-- Padding -->
+      <section class="demo-section">
+        <h3>6. Padding (Ruang Napas di dalam Elemen)/h3>
+       <div class="padding-small">Contoh 1: Padding kecil ruang dalam rapat </div>
+       <div class="padding-large">Contoh 2: Padding besar ruang dalam lega </div>
+      </section>
+
+      <!-- Contoh Pseudo Class -->
+      <section>
+        <button class="button-submit">Submit Here</button>
+      </section>
+    </section>
+  </body>
+</html>

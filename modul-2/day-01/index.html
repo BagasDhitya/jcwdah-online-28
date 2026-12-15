@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Kerangka Dasar HTML</title>
+  </head>
+  <body>
+    <!-- Heading Tags (h1 sampai h6) -->
+
+    <!-- disarankan untuk menggunakan secara berurutan: setelah h1, h2, h3, dst.-->
+    <!-- supaya nanti mudah dicari untuk SEO Google -->
+    <section>
+      <h1>Judul Utama Halaman (Heading 1)</h1>
+      <h2>Sub-judul Bagian (Heading 2)</h2>
+      <h3>Sub-subjudul Topik (Heading 3)</h3>
+      <h4>Judul Tingkat Empat (Heading 4)</h4>
+      <h5>Judul Tingkat Lima (Heading 5)</h5>
+      <h6>Judul Tingkat Enam (Heading 6)</h6>
+    </section>
+
+    <!-- Paragraph, Break, Comment Tag -->
+    <section>
+      <!-- <div>comment tag</div> -->
+      <h2>Paragraph dan Line Break</h2>
+      <p>
+        Ini adalah paragraf dummy pertama untuk melihat jarak bawaan antar-blok
+        teks di browser. Konten dibuat sederhana
+      </p>
+      <p>
+        Baris pertama pada paragraf kedua. <br />
+        Baris kedua setelah tag break dipaksa turun
+      </p>
+    </section>
+
+    <!-- Text Formatting -->
+    <section>
+      <h2>Text Formatting</h2>
+      <p>
+        Contoh teks dengan <strong>penekanan kuat (strong)</strong>,
+        <b>tebal visual</b>, <em>penekanan miring</em>, dan
+        <i>miring visual (i)</i>
+      </p>
+      <p>
+        Contoh penanda <mark>teks disorot (mark)</mark>,
+        <small>teks lebih kecil (small)</small>,
+        <del>teks terhapus (del)</del> , <ins>teks tersisip (ins)</ins>, serta
+        rumus Dummy H<sub>2</sub>O (subscript), dan X<sup>2</sup> (superscript)
+      </p>
+    </section>
+
+    <!-- Unordered List: Daftar yang tidak ada urutannya -->
+    <section>
+      <h2>Unordered List (Daftar Tanpa Urutan)</h2>
+      <ul style="list-style-type: square">
+        <li>Item daftar dummy pertama</li>
+        <li>Item daftar dummy kedua</li>
+        <li>Item daftar dummy ketiga</li>
+      </ul>
+      <ul style="list-style-type: disc">
+        <li>Item daftar dummy pertama</li>
+        <li>Item daftar dummy kedua</li>
+        <li>Item daftar dummy ketiga</li>
+      </ul>
+      <ul style="list-style-type: circle">
+        <li>Item daftar dummy pertama</li>
+        <li>Item daftar dummy kedua</li>
+        <li>Item daftar dummy ketiga</li>
+      </ul>
+    </section>
+
+    <!-- Ordered List: Daftar yang ada urutannya -->
+    <section>
+      <h2>Ordered List (Daftar Berurutan)</h2>
+      <ol style="list-style-type: lower-roman">
+        <li>Langkah dummy pertama</li>
+        <li>Langkah dummy kedua</li>
+        <li>Langkah dummy ketiga</li>
+      </ol>
+      <ol style="list-style-type: upper-alpha">
+        <li>Langkah dummy pertama</li>
+        <li>Langkah dummy kedua</li>
+        <li>Langkah dummy ketiga</li>
+      </ol>
+      <ol style="list-style-type: decimal">
+        <li>Langkah dummy pertama</li>
+        <li>Langkah dummy kedua</li>
+        <li>Langkah dummy ketiga</li>
+      </ol>
+    </section>
+
+    <!-- Table HTML -->
+    <section>
+      <h2>Tabel HTML Sederhana</h2>
+      <table border="1">
+        <!-- untuk mendefinisikan header tabel -->
+        <thead>
+          <tr>
+            <th>Kode Item</th>
+            <th>Nama Data Dummy</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <!-- untuk mendefinisikan body tabel -->
+        <tbody>
+          <tr>
+            <td>ITM-01</td>
+            <td>Contoh Baris Pertama</td>
+            <td>Aktif</td>
+          </tr>
+          <tr>
+            <td>ITM-02</td>
+            <td>Contoh Baris Kedua</td>
+            <td>Draft</td>
+          </tr>
+          <tr>
+            <td>ITM-03</td>
+            <td>Contoh Baris Ketiga</td>
+            <td>Selesai</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Anchor Tags (Absolute & Relative Link)-->
+    <section>
+      <h2>Anchor Tags (Tautan/Link)</h2>
+      <p>
+        <!-- Absolute link: mengarahkan ke URL eksternal lengkap -->
+        <a href="https://purwadhika.com/" target="_blank"
+          >Buka Link Purwadhika</a
+        >
+      </p>
+      <p>
+        <!-- Relative link: mengarahkan ke file lokal atau bagian di halaman yang sama -->
+        <a href="./tentang.html" target="_blank"
+          >Buka Halaman Tentang (Relative Link)</a
+        ><br />
+        <a href="#top">Kembali ke Atas</a>
+      </p>
+    </section>
+
+    <!-- Images Tag -->
+    <section>
+      <h2>Images Tag</h2>
+      <img src="./assets/capy-figure.jpg" alt="Capybara Lucu" width="120" />
+    </section>
+
+    <!-- Figure & Caption Tag -->
+    <section>
+      <h2>Figure and Figcaption</h2>
+      <figure>
+        <img
+          src="./assets/capy-figure.jpg"
+          alt="Ilustrasi Kartun Hewan Kapibara"
+          width="120"
+        />
+        <figcaption>Ilustrasi hewan kapibara yang lucu dan imut</figcaption>
+      </figure>
+    </section>
+
+    <!-- Form Input Sederhana -->
+    <section>
+      <h2>Contoh Form Input Sederhana</h2>
+      <!-- Input tipe text -->
+      <div>
+        <label for="fullName">Nama Lengkap: </label>
+        <input
+          type="text"
+          id="fullName"
+          name="fullName"
+          placeholder="Masukkan nama lengkap kamu ..."
+        />
+      </div>
+      <!-- Input tipe password -->
+      <div>
+        <label for="password">Password: </label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Masukkan password kamu disini ..."
+        />
+      </div>
+      <!-- input tipe number & date -->
+      <div>
+        <label for="participantAge">Usia: </label>
+        <input
+          type="number"
+          id="participantAge"
+          name="participantAge"
+          placeholder="Masukkan usia kamu ..."
+        />
+      </div>
+      <div>
+        <label for="registerDate">Tanggal Daftar: </label>
+        <input type="date" id="registerDate" name="registerDate" />
+      </div>
+
+      <!-- input tipe checkbox -->
+      <div>
+        <input
+          type="checkbox"
+          id="agreeTerms"
+          name="agreeTerms"
+          value="setuju"
+        />
+        <label for="agreeTerms">Saya menyetujui ketentuan yang berlaku</label>
+      </div>
+
+      <!-- button tags -->
+      <div>
+        <button>Submit</button>
+      </div>
+    </section>
+  </body>
+</html>
