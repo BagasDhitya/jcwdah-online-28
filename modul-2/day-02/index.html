@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Demo Advanced CSS</title>
+  </head>
+  <body>
+    <!-- FIXED: Tombol bantuan melayang di pojok layar -->
+    <button class="btn-cs-fixed">Chat Admin</button>
+
+    <header class="top-header">
+      <h1>Demo Advanced CSS</h1>
+      <p>Studi kasus komponen web sehari-hari</p>
+    </header>
+
+    <!-- STICKY: Menu kategori menempel di atas saat di-scroll -->
+    <nav class="sticky-menu">
+      <a href="#sec-position">Position</a>
+      <a href="#sec-flex">Flexbox</a>
+      <a href="#sec-grid">Grid</a>
+      <a href="#sec-media">Media Queries</a>
+      <a href="#sec-animasi">Animasi</a>
+      <a href="#sec-gradient">Gradient</a>
+    </nav>
+
+    <!-- POSITION: Static, Relative, & Absolute -->
+    <section id="sec-position" class="card-section">
+      <h2>1. CSS Position</h2>
+
+      <h3>A. Static & Relative (Geser Kartu Promo)</h3>
+      <div class="box-wrapper">
+        <div class="kotak static-box">Static (Posisi Normal)</div>
+        <div class="kotak relative-box">Relative (Geser 20px ke kanan)</div>
+      </div>
+
+      <h3>B. Absolute (Badge Diskon di Pojok Produk)</h3>
+      <div class="produk-card">
+        <span class="badge-diskon">Diskon 50%</span>
+        <p><strong>Kopi Susu Gula Aren</strong></p>
+        <p>Rp18.000</p>
+      </div>
+    </section>
+
+    <!-- Media Queries: Untuk mengatur perilaku layout/komponen saat layar browser berubah -->
+    <section id="sec-media" class="card-section">
+      <h2>2. Media Queries</h2>
+
+      <h3>Contoh 1: Warna banner berubah sesuai lebar layar</h3>
+      <div class="mq-banner">
+        Tampilan desktop (biru) / tablet (orange) / HP (hijau)
+      </div>
+
+      <h3>Contoh 2: Kartu kontak sejajar di Desktop, bertumpuk di HP</h3>
+      <div class="mq-cards">
+        <div class="item-box">Cabang Jakarta</div>
+        <div class="item-box">Cabang Bandung</div>
+      </div>
+    </section>
+
+    <!-- FLEXBOX: Untuk mengatur posisi elemen supaya horizontal/vertikal semua -->
+    <section id="sec-flex" class="card-section">
+      <h2>3. CSS Flexbox</h2>
+
+      <h3>Contoh 1: Navbar toko online (space-between)</h3>
+      <div class="flex-navbar">
+        <strong>WarungKita</strong>
+        <div class="flex-links">
+          <span>Beranda</span>
+          <span>Menu</span>
+          <span>Kontak</span>
+        </div>
+      </div>
+
+      <h3>Contoh 2: Tombol action sejajar tengah (align-items: center)</h3>
+      <div class="flex-center-box">
+        <span>Status Pesanan:</span>
+        <button class="btn-simple">Lacak Kurir</button>
+      </div>
+
+      <h3>Contoh 3: Daftar Tag Kategori Rapi (flex-wrap)</h3>
+      <div class="flex-tags">
+        <span class="tag">Elektronik</span>
+        <span class="tag">Pakaian Pria</span>
+        <span class="tag">Makanan Ringan</span>
+        <span class="tag">Alat Dapur</span>
+        <span class="tag">Hobi & Olahraga</span>
+        <span class="tag">Kesehatan</span>
+        <span class="tag">Musik</span>
+        <span class="tag">Alat Pertukangan</span>
+        <span class="tag">Aksesoris HP</span>
+      </div>
+
+      <h3>Contoh 4: Urutan Langkah Pengiriman</h3>
+      <div class="flex-timeline">
+        <div class="step">1. Pesanan Dibuat</div>
+        <div class="step">2. Dikemas Penjual</div>
+        <div class="step">3. Dalam Pengiriman</div>
+      </div>
+    </section>
+
+    <!-- GRID: Untuk mengatur jumlah elemen terhadap baris/kolom yang diinginkan -->
+    <section id="sec-grid" class="card-section">
+      <h2>4. CSS Grid</h2>
+
+      <h3>Contoh 1: Katalog Produk 3 kolom (repeat 3, fr)</h3>
+      <div class="grid-3-kolom">
+        <div class="item-box">Nasi Goreng</div>
+        <div class="item-box">Mie Ayam</div>
+        <div class="item-box">Sate Ayam</div>
+      </div>
+
+      <h3>Contoh 2: Layout Halaman Utama + Sidebar (2fr 1fr)</h3>
+      <div class="grid-sidebar">
+        <div class="item-box">Artikel Berita</div>
+        <div class="item-box">Daftar Berita</div>
+      </div>
+
+      <h3>Contoh 3: Galeri Foto Otomatis (auto-fit & minmax)</h3>
+      <div class="grid-auto">
+        <div class="item-box">Foto 1</div>
+        <div class="item-box">Foto 2</div>
+        <div class="item-box">Foto 3</div>
+        <div class="item-box">Foto 4</div>
+        <div class="item-box">Foto 5</div>
+        <div class="item-box">Foto 6</div>
+        <div class="item-box">Foto 7</div>
+        <div class="item-box">Foto 8</div>
+        <div class="item-box">Foto 9</div>
+      </div>
+    </section>
+
+    <!-- ANIMATION 2D & 3D -->
+    <section id="sec-animasi" class="card-section">
+      <h2>5. Animation 2D & 3D</h2>
+
+      <h3>A. Animation 2D</h3>
+      <div class="demo-row">
+        <div class="anim-box anim-2d-geser">2D: Geser Kanan-Kiri</div>
+        <div class="anim-box anim-2d-putar">2D: Ikon Loading Putar</div>
+      </div>
+
+      <h3>B. Animation 3D</h3>
+      <div class="demo-row perspective-area">
+        <div class="anim-box anim-3d-flip">3D: Kartu Membalik (rotateY)</div>
+        <div class="anim-box anim-3d-maju">
+          3D: Efek Maju ke Depan (translateZ)
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
