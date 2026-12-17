@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter - JavaScript DOM</title>
+</head>
+
+<body>
+    <h1 id="counter-title">Jumlah Klik: 0</h1>
+    <button id="increment-btn">Tambah</button>
+
+    <script>
+
+        // ambil referensi elemen dari DOM
+        const counterTitleElement = document.getElementById("counter-title")
+        const incrementButton = document.getElementById("increment-btn")
+
+        // inisialisasi state/nilai awal
+        let clickCount = 0
+
+        // proses: memperbarui nilai lalu tulis ulang teks ke DOM secara manual
+        incrementButton.addEventListener("click", () => {
+            clickCount += 1
+            counterTitleElement.textContent = `Jumlah Klik: ${clickCount}`
+        })
+    </script>
+</body>
+
+</html>
